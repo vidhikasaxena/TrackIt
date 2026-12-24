@@ -3,7 +3,7 @@ import { Routes, Route, Navigate } from "react-router";
 
 import ApplicationDetailPage from "./pages/ApplicationDetailPage";
 import ApplicationsPage from "./pages/ApplicationsPage";
-import CreateApplication from "./pages/createApplication";
+import CreateApplication from "./pages/CreateApplication.jsx";
 import HomePage from "./pages/HomePage";
 import LoginPage from "./pages/loginPage.jsx";
 
